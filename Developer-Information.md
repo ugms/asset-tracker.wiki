@@ -1,11 +1,9 @@
 # Setup
-***
 To get a local `development` instance running on your computer:
 
 1. Clone this repo
 
 # Using Git and Github for development
-***
 ```
 feature_development_loop:
 
