@@ -2,6 +2,8 @@
 To get a local `development` instance running on your computer:
 
 1. Clone this repo
+2. In the repo directory, do `npm install`
+3. Type `npm run dev` to start the server. Changes to files will be automatically watched and recompiled.
 
 # Using Git and Github for development
 ```
